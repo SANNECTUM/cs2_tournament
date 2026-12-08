@@ -23,31 +23,20 @@ INFO_COLUMNS = [
 TEAMS_COLUMNS = ["team_name", "player_name", "rating"]
 
 DEFAULT_TOURNAMENT_INFO: dict[str, str] = {
-    "title": "CS2 Friendly LAN Cup",
-    "date_time": "Суббота, 19:00 (сбор в 18:30)",
-    "location": "Компьютерный клуб Colizeum, ул. Примерная, д. 10 (м. Технопарк)",
-    "budget": "1500 руб. с человека за пакет 5 часов",
-    "format_rules": "5х5 или 4х4 по явке, сетка Double Elimination, BO1, финал BO3",
+    "title": "CS2 Friendly LAN Tournament",
+    "date_time": "Дата и время уточняются",
+    "location": "Компьютерный клуб (адрес уточняется)",
+    "budget": "Стоимость участия уточняется",
+    "format_rules": "5х5 или 4х4 по явке",
     "checklist": (
         "1. Свои девайсы (мышь, коврик, наушники по желанию)\n"
         "2. Телефон с активным Steam Guard (для быстрого входа по QR)\n"
         "3. Прийти за 20 минут до старта брони для настройки ПК и разминки"
     ),
-    "server_connect": "connect 127.0.0.1:27015; password cs2lan (или ссылка на FACEIT-хаб)",
+    "server_connect": "Ссылка на лобби / IP сервера появится перед стартом",
 }
 
-DEFAULT_PLAYERS: list[dict[str, Any]] = [
-    {"id": 1, "name": "s1mple_fan", "base_rating": 9, "player_rating": 9, "status": "Идет"},
-    {"id": 2, "name": "m0NESY_jr", "base_rating": 8, "player_rating": 8, "status": "Идет"},
-    {"id": 3, "name": "B1t_Headshot", "base_rating": 7, "player_rating": 7, "status": "Идет"},
-    {"id": 4, "name": "electroNic_ru", "base_rating": 7, "player_rating": 7, "status": "Идет"},
-    {"id": 5, "name": "Perfecto_clutch", "base_rating": 6, "player_rating": 6, "status": "Идет"},
-    {"id": 6, "name": "chopper_igl", "base_rating": 6, "player_rating": 6, "status": "Идет"},
-    {"id": 7, "name": "donk_style", "base_rating": 8, "player_rating": 8, "status": "Идет"},
-    {"id": 8, "name": "sh1ro_awp", "base_rating": 5, "player_rating": 5, "status": "Идет"},
-    {"id": 9, "name": "magixx_support", "base_rating": 4, "player_rating": 4, "status": "Думает"},
-    {"id": 10, "name": "zont1x_anchor", "base_rating": 5, "player_rating": 5, "status": "Думает"},
-]
+DEFAULT_PLAYERS: list[dict[str, Any]] = []
 
 _JSON_LOCK = threading.Lock()
 

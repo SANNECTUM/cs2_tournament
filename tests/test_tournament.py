@@ -58,17 +58,17 @@ def test_database_json_crud_and_dedup(tmp_path: Path) -> None:
     db = TournamentDB(json_path=db_file, backend="json")
 
     assert db.backend_name == "json"
-    players = db.get_players()
-    assert len(players) == 10
+    assert len(db.get_players()) == 0
 
-    # Add duplicate (case-insensitive) and unique player
+    # Add duplicate (case-insensitive) and unique players
+    db.add_player("s1mple_fan", 8, status="Идет")
     db.add_player("S1MPLE_FAN", 10, status="Идет")
     db.add_player("new_pro", 9, status="Идет")
-    assert len(db.get_players()) == 12
+    assert len(db.get_players()) == 3
 
     removed = db.remove_duplicate_players()
     assert removed == 1
-    assert len(db.get_players()) == 11
+    assert len(db.get_players()) == 2
 
     # Save and read tournament info
     info = db.get_tournament_info()
