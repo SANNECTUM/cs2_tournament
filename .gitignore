@@ -1,0 +1,10 @@
+.env
+.streamlit/secrets.toml
+data.json
+*.tmp
+service_account.json
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
